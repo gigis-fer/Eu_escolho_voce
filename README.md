@@ -9,7 +9,6 @@ Não sabe o que cozinhar? Escolha entre **doce** ou **salgado**, toque em **Sort
 - Sorteio com "roleta" de fotos
 - Receita com foto, ingredientes separados por grupo e modo de preparo
 - Opção de sortear novamente
-- Botão de voltar para trocar o tipo de receita
 
 ## Tecnologias
 
